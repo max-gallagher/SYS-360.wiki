@@ -4,7 +4,7 @@
 
 [[ Lab 1-1: Accessing the AWS Sandbox ]]
 
-[[ Lab 1-2: AWS Learner-Lab Set-Up ]]
+[[ Lab 1-2 AWS Learner-Lab Set-Up ]]
 
 [[ Lab 2-1: Getting Started with Amazon EC2 ]]
 
