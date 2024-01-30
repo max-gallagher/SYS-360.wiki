@@ -11,3 +11,7 @@
 [[ Lab 2-2: EC2 Web Server ]]
 
 [[ Lab 2-3 IAM Console ]]
+
+## Assignments
+
+[[ Assignment 2-1: AWS Cloud Foundations Module 1]]
