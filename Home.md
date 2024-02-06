@@ -12,6 +12,8 @@
 
 [[ Lab 2-3 IAM Console ]]
 
+[[ Lab 3-1 AWS with CLI ]]
+
 ## Assignments
 
 [[ Assignment 2-1: AWS Cloud Foundations Module 1]]
