@@ -14,6 +14,8 @@
 
 [[ Lab 3-1 AWS with CLI ]]
 
+[[ Lab 3-2 AWS EC2 with CLI ]]
+
 ## Assignments
 
 [[ Assignment 2-1: AWS Cloud Foundations Module 1]]
