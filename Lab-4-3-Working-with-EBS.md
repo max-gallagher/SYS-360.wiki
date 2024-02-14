@@ -16,5 +16,9 @@ Task 4: Screenshot of cat command showing that you were able to create a file on
 
 Task 5: Screenshot showing completed snapshot
 
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/c28cd16a-2262-4183-b0f9-4c85a0cb022f)
 
 Task 6: Screenshot showing file from restored volume
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/94d40a71-9f72-4412-94a0-0ac2836fcecd)
+
