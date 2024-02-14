@@ -16,6 +16,8 @@
 
 [[ Lab 3-2 AWS EC2 with CLI ]]
 
+[[ Lab 4-1 AWS S3 Encryption Lab  - Part 1 ]]
+
 ## Assignments
 
 [[ Assignment 2-1: AWS Cloud Foundations Module 1]]
