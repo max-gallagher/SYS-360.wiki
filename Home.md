@@ -16,7 +16,7 @@
 
 [[ Lab 3-2 AWS EC2 with CLI ]]
 
-[[ Lab 4-1 AWS S3 Encryption Lab  - Part 1 ]]
+[[ Lab 4-1 AWS S3 Encryption Lab Part 1 ]]
 
 ## Assignments
 
