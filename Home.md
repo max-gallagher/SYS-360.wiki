@@ -21,6 +21,15 @@
 [[ Lab 4-2 S3 SSE Client Provided Keys ]]
 
 [[ Lab 4-3 Working with EBS ]]
+
+[[ Lab 5-1 LAMP Stack in AWS - Part 1 ]]
+
+[[ Lab 5-2 LAMP Stack in AWS Part 2 ]]
+
+[[ Lab 5-3 Setting up WordPress on LAMP ]]
+
 ## Assignments
 
 [[ Assignment 2-1: AWS Cloud Foundations Module 1]]
+
+[[ Assignment 5-1 Protecting Data in Your Application ]]
