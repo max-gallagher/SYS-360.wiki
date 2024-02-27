@@ -80,7 +80,7 @@
 
 * Add and remove contacts as you wish to test
 
-** Deliverables
+## Deliverables
 
 Submission: Screenshot of address book with contacts including your name or other identifying info:
 
