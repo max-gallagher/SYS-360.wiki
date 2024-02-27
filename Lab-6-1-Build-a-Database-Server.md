@@ -1,5 +1,3 @@
-# Lab 6-1 Build a Database Server
-
 ## Task 1: Create a Security Group for the RDS DB Instance
 
 ## Task 2: Create a DB Subnet Group
