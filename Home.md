@@ -28,6 +28,10 @@
 
 [[ Lab 5-3 Setting up WordPress on LAMP ]]
 
+[[ Lab 6-1 Build a Database Server ]]
+
+[[ Lab 6-2 Getting Started with DynamoDB ]]
+
 ## Assignments
 
 [[ Assignment 2-1: AWS Cloud Foundations Module 1]]
