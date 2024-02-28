@@ -32,6 +32,8 @@
 
 [[ Lab 6-2 Getting Started with DynamoDB ]]
 
+[[ Lab 7-1 Class lab - IAM and Lightsail ]]
+
 ## Assignments
 
 [[ Assignment 2-1: AWS Cloud Foundations Module 1]]
