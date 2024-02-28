@@ -18,6 +18,16 @@ Submit: Screenshot of successful query of AlbumTitle index)
 
 ![image](https://github.com/max-gallagher/SYS-360/assets/70865313/86b87657-73b5-430a-a2e8-5dda06c64f29)
 
+Submit: Screenshot of successful query of new table
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/14a4cd89-aeba-434f-83b5-741c46091257)
+
+Submit Screenshot: Showing the specifics of why the 2 items failed import
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/587ece76-0fd1-404e-8eb6-c65a042e243a)
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/ae51f7a6-8834-4021-be1d-3e091d4e241b)
+
 ## Step 1 Creating a Table
 
 * Under services go to DynamoDB and then navigate to the dashboard
@@ -81,4 +91,27 @@ Step 4: Create a Global Secondary Index
 
 ![image](https://github.com/max-gallagher/SYS-360/assets/70865313/12f727b2-ac0c-420b-921e-540738ed5fbf)
 
-*
+* From DynamoDB use the Import from S3 feature
+
+* Select the new s3 bucket
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/25114be4-7708-4c88-b0f1-3cab8ecb5881)
+
+* Name the table and use PK and SK for the respective keys
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/3fd9d653-ef63-463f-b154-859d50ea5e23)
+
+* Everything else is default
+
+* Once created it will have some validation errors but still try and run a query, results of a successful query are shown below
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/cb90b1d5-001d-452e-ac8a-331e68e54ca9)
+
+Step 6 Troubleshooting Import
+
+* Follow the Validation Error in DynamoDB to get to the error logs in CloudWatch
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/587ece76-0fd1-404e-8eb6-c65a042e243a)
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/ae51f7a6-8834-4021-be1d-3e091d4e241b)
+
