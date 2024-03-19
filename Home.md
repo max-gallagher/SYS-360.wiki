@@ -34,6 +34,10 @@
 
 [[ Lab 7-1 Class lab - IAM and Lightsail ]]
 
+[[ Lab 8-1: TLS for LAMP Stack ]]
+
+[[ Lab 8-2 - Let's Encrypt for TLS ]]
+
 ## Assignments
 
 [[ Assignment 2-1: AWS Cloud Foundations Module 1]]
