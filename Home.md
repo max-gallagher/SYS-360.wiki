@@ -34,9 +34,11 @@
 
 [[ Lab 7-1 Class lab - IAM and Lightsail ]]
 
-[[ Lab 8-1: TLS for LAMP Stack ]]
+[[ Lab 8-1 TLS for LAMP Stack ]]
 
-[[ Lab 8-2 - Let's Encrypt for TLS ]]
+[[ Lab 8-2 Let's Encrypt for TLS ]]
+
+[[ Lab 9-1 Monitoring Instances with Amazon CloudWatch ]]
 
 ## Assignments
 
