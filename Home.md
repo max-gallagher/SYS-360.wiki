@@ -40,6 +40,10 @@
 
 [[ Lab 9-1 Monitoring Instances with Amazon CloudWatch ]]
 
+[[ Lab 10-1 AWS Virtual Private Cloud ]]
+
+[[ Lab 10-2 VPC From Scratch ]]
+
 ## Assignments
 
 [[ Assignment 2-1: AWS Cloud Foundations Module 1]]
