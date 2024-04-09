@@ -51,3 +51,5 @@
 [[ Assignment 5-1 Protecting Data in Your Application ]]
 
 [[ Assignment 9-1 AWS Security Logging and Monitoring ]]
+
+[[ Assignment 11-1 Module 4 and Lab 4.1 from Cloud Security Foundations ]]
