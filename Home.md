@@ -44,6 +44,10 @@
 
 [[ Lab 10-2 VPC From Scratch ]]
 
+[[ Lab 11-1 NAT Gateways Instance ]]
+
+[[ Lab 11-2 AWS VPC NACLs ]]
+
 ## Assignments
 
 [[ Assignment 2-1: AWS Cloud Foundations Module 1]]
