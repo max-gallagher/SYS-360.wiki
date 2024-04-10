@@ -48,6 +48,8 @@
 
 [[ Lab 11-2 AWS VPC NACLs ]]
 
+[[ Lab 12-1 Cloud Trail ]]
+
 ## Assignments
 
 [[ Assignment 2-1: AWS Cloud Foundations Module 1]]
