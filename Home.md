@@ -50,6 +50,10 @@
 
 [[ Lab 12-1 Cloud Trail ]]
 
+[[ 13-1 ]]
+
+[[ 13=2 ]]
+
 ## Assignments
 
 [[ Assignment 2-1: AWS Cloud Foundations Module 1]]
