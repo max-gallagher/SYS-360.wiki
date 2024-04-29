@@ -8,6 +8,8 @@
 
 **VPC**
 
+* Create a new VPC (for subnet range I did 10.0.0.0/16)
+
 ![image](https://github.com/max-gallagher/SYS-360/assets/70865313/deb9d8c5-e83e-4b72-b518-0868b8558f6c)
 
 **Subnets**
