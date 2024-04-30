@@ -8,44 +8,103 @@
 
 **VPC**
 
-* Create a new VPC (for subnet range I did 10.0.0.0/16)
+* Create a new VPC (for subnet range I did 10.10.0.0/16)
 
-![image](https://github.com/max-gallagher/SYS-360/assets/70865313/deb9d8c5-e83e-4b72-b518-0868b8558f6c)
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/9954a53b-8ebc-41dc-845e-130d6fe8eaab)
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/c13e0372-3274-439c-9847-a97ebfd8a1fc)
+
 
 **Subnets**
 
 * Public Subnet
 
-![image](https://github.com/max-gallagher/SYS-360/assets/70865313/0e6ecf9f-7c74-4693-abb8-3b2021296330)
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/0b09a2f1-ea60-492a-83cc-e55e30104f47)
+
 
 * Private Subnet
 
-![image](https://github.com/max-gallagher/SYS-360/assets/70865313/356ab8ba-b125-4fa8-b8ae-5de4295f2f66)
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/bac37646-3834-454d-8abf-b2325fbedfde)
+
+* Ensure that everything was created properly
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/4c6a4d87-824a-4388-b366-a09829627a81)
+
 
 ## Internet Gateways
 
-![image](https://github.com/max-gallagher/SYS-360/assets/70865313/de0c371a-1047-4ce4-acfa-0201ee243f3a)
+* Create Gateway
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/5935a06c-6d9c-4d0f-be95-7f6cf04b3f96)
 
 * Attach it to the VPC
 
-![image](https://github.com/max-gallagher/SYS-360/assets/70865313/1f1a3c55-e436-428e-b1e2-376ea44f71a3)
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/81473ac5-3fea-44b7-9d71-914731a83f54)
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/a7927dcc-5d21-4e35-8fdc-862b04826f92)
 
 ## Route Tables
 
 * Create both public and private route tables
 
-![image](https://github.com/max-gallagher/SYS-360/assets/70865313/0bcabaaa-06c4-441e-9791-3cc0c5dd0b72)
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/5a213c20-e3cb-4a7f-bc38-636fa0aaf4cf)
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/62907fca-25e1-4204-95fd-386c5d375a0b)
+
 
 * Associate the subnets with their respective tables
 
-![image](https://github.com/max-gallagher/SYS-360/assets/70865313/79f105aa-9f6d-4b6d-bf8a-2b911e57f968)
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/f1442e92-c15b-4c7c-8dc9-c090534078d2)
 
-![image](https://github.com/max-gallagher/SYS-360/assets/70865313/97337680-2407-45a8-949a-5d474a5adbf2)
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/232cd803-17ff-4005-987c-a5121b4d90a8)
 
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/a2a8e0c8-fdce-4049-a37e-1211f0448e84)
+
+* Config public table to allow for internet traffic (make sure to select the internet gateway we made earlier)
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/af80b47a-ea2b-4fb7-a66e-79b430b755bd)
+
+## Elastic IPs
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/ee500b63-798d-4d93-9c1f-1adb834a3641)
 
 ### Create Instances
 
+* Go to EC2 Console
+
+* Go to instances then create instance
+
+## Linux-Apache-PHP (Public Subnet 10.10.10.25)
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/14a7a3a8-f9f2-4ec0-98e4-51752c9eb141)
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/041be1a1-174e-485e-b838-f45f1e898434)
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/75174c3e-f0ef-481d-9195-469bdf3ced1a)
+
+## Jumpbox (Public Subnet 10.10.10.30)
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/3d1b32e3-6506-42d8-a32e-d2c5aadf6894)
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/b27f7232-2808-4b5a-8a38-8c4c465b285b)
+
+## MySQL (Private 10.10.15.60)
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/23d85d31-33f6-41a9-84a0-8fc44627b606)
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/2fa7270e-0e09-4faf-a729-9eb0b2eb67c5)
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/03f7e2ee-6aa1-4230-b594-be2fd48dc967)
+
+## Results
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/10915061-4271-4587-a218-20c2a7cd0116)
+
 ### Configure Security Groups
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/30fcb982-9183-4244-aeb7-a9fad843cfbd)
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/ca536b07-010b-4d78-b66b-f0e71e6404c4)
+
 
 ### NAT-Gateway
 
