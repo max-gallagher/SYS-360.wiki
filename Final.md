@@ -64,8 +64,11 @@
 ![image](https://github.com/max-gallagher/SYS-360/assets/70865313/af80b47a-ea2b-4fb7-a66e-79b430b755bd)
 
 ## Elastic IPs
+* Create 2 Elastic IPs
 
 ![image](https://github.com/max-gallagher/SYS-360/assets/70865313/ee500b63-798d-4d93-9c1f-1adb834a3641)
+
+* Once EC2 instances are made allocate them to the 2 on the public subnet
 
 ### Create Instances
 
