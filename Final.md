@@ -101,11 +101,22 @@
 
 ### Configure Security Groups
 
+* Public Security Group
+
 ![image](https://github.com/max-gallagher/SYS-360/assets/70865313/30fcb982-9183-4244-aeb7-a9fad843cfbd)
+
+* Private Security Group
 
 ![image](https://github.com/max-gallagher/SYS-360/assets/70865313/ca536b07-010b-4d78-b66b-f0e71e6404c4)
 
 
 ### NAT-Gateway
+
+* Go back to VPC
+
+* Go to NAT Gateways and create a new gateway on the Public Subnet
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/cca695b6-62ad-4224-bf45-4302594bd3ac)
+
 
 ### EC2 Web and MySQL as a LAMP Stack
