@@ -70,6 +70,9 @@
 
 * Once EC2 instances are made allocate them to the 2 on the public subnet
 
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/554cae8a-5293-4757-a811-db5b27273f85)
+
+
 ### Create Instances
 
 * Go to EC2 Console
