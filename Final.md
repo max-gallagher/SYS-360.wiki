@@ -145,3 +145,35 @@
 
 MySQL installation
 
+* On MySQL box run 
+
+```
+apt-get update
+apt-get install mysql-server
+```
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/a19c898d-d68f-45a1-84db-ecde4b4a1d97)
+
+* Ensure it is running
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/5bdee759-dd4f-4739-b2b9-32e9ac6be99e)
+
+* Setup MySQL/Wordpress
+
+Source: https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-on-centos-7
+
+* Login to mysql with:
+
+```
+mysql -u root -p
+```
+
+* Start setting up wordpress by creating the database and a new privileged user for it
+
+```
+CREATE DATABASE wordpress;
+CREATE USER max@10.10.10.25 IDENTIFIED BY 'insert password here';
+GRANT ALL PRIVILEGES ON wordpress.* TO max@10.10.10.25;
+FLUSH PRIVILEGES;
+```
+
