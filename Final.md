@@ -124,6 +124,8 @@
 
 ![image](https://github.com/max-gallagher/SYS-360/assets/70865313/cca695b6-62ad-4224-bf45-4302594bd3ac)
 
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/3774cf31-4127-449f-969c-3ca2be51d57e)
+
 
 ### Test Connectivity
 
@@ -137,9 +139,9 @@
 
 * SSH into MySQL from jumpbox
 
-![image](https://github.com/max-gallagher/SYS-360/assets/70865313/c65341aa-0f85-423b-93ed-5c7ae900166d)
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/18e44429-33b6-4768-a1e2-39f487ff0b64)
 
 ### EC2 Web and MySQL as a LAMP Stack
 
-
+MySQL installation
 
