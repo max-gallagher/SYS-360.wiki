@@ -177,3 +177,32 @@ GRANT ALL PRIVILEGES ON wordpress.* TO max@10.10.10.25;
 FLUSH PRIVILEGES;
 ```
 
+* Move over to the Web box and install wordpress 
+
+(pre-requisites)
+```
+sudo apt-get update
+sudo apt-get install apache2
+sudo apt-get install php
+sudo apt-get install php-gd
+sudo apt-get install php-mysqlnd
+sudo apt-get install mariadb-client
+sudo systemctl enable apache2
+sudo systemctl start apache2
+```
+(wordpress install)
+```
+wget http://wordpress.org/latest.tar.gz
+tar xzvf latest.tar.gz
+sudo rsync -avP ~/wordpress/ /var/www/html/
+sudo mkdir /var/www/html/wp-content/uploads
+sudo chown -R www-data:www-data /var/www/html/*
+cd /var/www/html
+cp wp-config-sample.php wp-config.php
+```
+
+* You now need to edit wp-config.php to contain your MySql/Wordpress credentials
+
+* Once that has been done restart apache and you should be all set
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/203ed3f5-6fe4-4a01-a6ff-232f780d3443)
