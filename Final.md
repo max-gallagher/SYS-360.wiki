@@ -125,4 +125,21 @@
 ![image](https://github.com/max-gallagher/SYS-360/assets/70865313/cca695b6-62ad-4224-bf45-4302594bd3ac)
 
 
+### Test Connectivity
+
+* SSH into web
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/7c8f12fd-f349-43cc-9b1c-f3dbd9e91d57)
+
+* SSH into jumpbox
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/b41250e5-734f-47b0-afe6-870fd072d5fa)
+
+* SSH into MySQL from jumpbox
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/c65341aa-0f85-423b-93ed-5c7ae900166d)
+
 ### EC2 Web and MySQL as a LAMP Stack
+
+
+
