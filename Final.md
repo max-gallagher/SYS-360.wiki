@@ -206,3 +206,8 @@ cp wp-config-sample.php wp-config.php
 * Once that has been done restart apache and you should be all set
 
 ![image](https://github.com/max-gallagher/SYS-360/assets/70865313/203ed3f5-6fe4-4a01-a6ff-232f780d3443)
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/3fe1443f-a4ec-4289-89d7-8d97951632b9)
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/d9d980a9-fd93-45c9-a332-8e9368a73986)
+
