@@ -225,7 +225,7 @@ cp wp-config-sample.php wp-config.php
 
 * Go to the cloudwatch dashboard and click on the all metrics tab on the left of the screen
 
-* Find 3 metrics you want to set alarms for, I chose EC2 CPU Utilization, NAT Gateway PacketsDropCount, and EC2 NetworkPacketsIn
+* Find 3 metrics you want to set alarms for, I chose EC2 CPU Utilization, NAT Gateway PacketsDropCount, and EC2 StatusCheckFailed
 
 * Once you have found the metrics you want to monitor click on it and you should be brought to a screen like shown below
 
@@ -236,4 +236,32 @@ cp wp-config-sample.php wp-config.php
   * For cpu utilization i made the threshold 80% usage
 
 ![image](https://github.com/max-gallagher/SYS-360/assets/70865313/44076b13-2f0c-4f80-9cb3-3b3fd90d4949)
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/93ec7e6f-124b-4d84-a814-844c6275545f)
+
+* Now do this for all 3 metrics
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/8dd2afa3-1e37-4380-be07-c1dd1206b6c8)
+
+## Configure CloudTrail for AWS auditing
+
+* Head over to the cloudtrail dashboard
+
+* Create a new trail (CTFinal)
+
+* Create a new S3 Bucket in this case I just kept the default name
+
+* Disable SSE-KMS encryption
+
+* Add 1 key + value combo in tags, in this case I just made the key Final and the value Cloudtrail
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/56b9a3da-490a-4191-a0e2-7d2b00cdd82f)
+
+* Click next and enable insight events
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/cb2e96ab-f354-4e00-b7d3-d2d2cd543cc7)
+
+* Leave everything else as default and create the trail
+
+* After some time cloudtrail logs should begin to populate in the s3 bucket
 
