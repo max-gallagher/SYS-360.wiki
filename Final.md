@@ -211,3 +211,29 @@ cp wp-config-sample.php wp-config.php
 
 ![image](https://github.com/max-gallagher/SYS-360/assets/70865313/d9d980a9-fd93-45c9-a332-8e9368a73986)
 
+# Part 2
+
+## Configure CloudWatch for Instance Monitoring
+
+* Turn on detailed monitoring for Web and MySQL instances and basic monitoring for the jump box
+  * to turn on detailed monitoring click the check box next to the desired ec2 instance then go to actions -> monitor and troubleshoot -> manage detailed monitoring and then click enable.
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/7753904d-79fb-49f6-969c-81c998b55bc0)
+
+
+### Configure CloudWatch for Instance Metrics:
+
+* Go to the cloudwatch dashboard and click on the all metrics tab on the left of the screen
+
+* Find 3 metrics you want to set alarms for, I chose EC2 CPU Utilization, NAT Gateway PacketsDropCount, and EC2 NetworkPacketsIn
+
+* Once you have found the metrics you want to monitor click on it and you should be brought to a screen like shown below
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/5c529f65-2793-404d-ac4e-c83aa8477288)
+
+* Click the bell icon next to the instances you want to set the alarm for in order to create the alarm
+
+  * For cpu utilization i made the threshold 80% usage
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/44076b13-2f0c-4f80-9cb3-3b3fd90d4949)
+
