@@ -265,3 +265,9 @@ cp wp-config-sample.php wp-config.php
 
 * After some time cloudtrail logs should begin to populate in the s3 bucket
 
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/ebacbbb0-2c94-44fa-810b-6db741b8f279)
+
+* Here is an example of one of the cloudtrail logs, this log entry specifically represent API calls made from my AWS environment, containing details such as the event source, event name, user identity and, request parameters.
+
+![image](https://github.com/max-gallagher/SYS-360/assets/70865313/135317e3-31ae-456b-9644-94b628ed3171)
+
